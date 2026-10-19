@@ -1,0 +1,5 @@
+# The one required check of the canary project.
+[[required_checks]]
+identity = "canary-diff-check"
+check_name = "Canary diff check"
+workflow_path = ".github/workflows/canary.yml"
