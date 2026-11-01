@@ -15,3 +15,4 @@ canary 6cd84226 claude mxmini
 canary 88cbfb52 claude mxmini
 canary 1a2c45db claude mxmini
 canary d407d80e claude mxmini
+canary eb2bc28f claude mxmini
