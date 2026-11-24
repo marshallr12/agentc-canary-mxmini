@@ -38,3 +38,4 @@ canary 4f337ec7 claude mxmini
 canary a6e67b67 claude mxmini
 canary c7a648e7 claude mxmini
 canary b5fbe6ab claude mxmini
+canary 08ce9429 claude mxmini
