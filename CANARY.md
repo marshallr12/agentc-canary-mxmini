@@ -62,3 +62,4 @@ canary a3c31e0d claude mxmini
 canary e3e16183 claude mxmini
 canary df6df69a claude mxmini
 canary 2c9e99ae claude mxmini
+canary dbd19f54 claude mxmini
